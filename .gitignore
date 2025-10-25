@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data files (optional if sensitive)
+data/*.csv
+
+# Power BI autosave
+*.pbix.autosave
