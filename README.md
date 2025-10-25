@@ -1,86 +1,88 @@
-🩺 Healthcare Big Data Integration – Analytics Prototype
-📌 Overview
+# 🩺 Healthcare Big Data Integration – Analytics Prototype  
 
-Hospitals often struggle to provide personalized care due to fragmented patient data across systems.
-This project demonstrates a prototype for integrating Electronic Health Records (EHR), Wearable IoT data, and Genomic information into one analytical dataset to derive actionable patient insights.
+> **Goal:** Integrate EHR, wearable IoT, and genomic data to build personalized healthcare insights through Python and Power BI.  
 
-Goal: Build a simplified healthcare analytics pipeline that merges heterogeneous health data sources and visualizes patient health and risk patterns in Power BI.
+---
 
-⚙️ Tech Stack
+## 🌐 Overview  
+Hospitals often struggle to provide personalized care due to fragmented patient data across multiple systems.  
+This project demonstrates a **prototype architecture** that unifies **Electronic Health Records (EHR)**, **Wearable IoT streams**, and **Genomic data** into a single analytical dataset for improved diagnosis and patient outcomes.  
 
-Python (Pandas) – Data cleaning, integration, feature engineering
+**Objective:** Build a simplified healthcare analytics pipeline that merges heterogeneous health data sources and visualizes patient health and risk patterns in Power BI.
 
-Power BI – Data visualization and dashboard creation
+---
 
-Tools/Concepts: CSV ingestion, groupby aggregation, data normalization, KPI visualization
+## ⚙️ Tech Stack  
 
-🧩 Data Integration Workflow
+| Tool / Concept | Purpose |
+|----------------|----------|
+| **Python (Pandas)** | Data cleaning, integration, and transformation |
+| **Power BI** | Visualization and dashboard creation |
+| **Data Concepts** | CSV ingestion, groupby aggregation, normalization, KPI visualization |
 
-Input Datasets
+---
 
-ehr_sample.csv – Patient demographic & diagnosis data
+## 🧩 Data Integration Workflow  
 
-wearable_sample.csv – Heart rate, steps, and sleep stats from wearables
+### 📂 Input Datasets  
+| File | Description |
+|------|--------------|
+| `ehr_sample.csv` | Patient demographics & diagnosis data |
+| `wearable_sample.csv` | Heart rate, steps, and sleep stats from wearables |
+| `genomics_sample.csv` | Simplified genetic risk scores |
 
-genomics_sample.csv – Simplified genetic risk scores
+---
 
-Integration Script
-File: scripts/build_integrated.py
+### 🧠 Integration Script  
+📄 **File:** `scripts/build_integrated.py`  
 
-Aggregates and merges EHR, wearable, and genomics data by patient_id
-
-Computes an overall_health_index using normalized features
-
-Outputs final merged dataset:
-
-data/patient_integrated.csv
+🔹 Merges EHR, wearable, and genomics data by `patient_id`  
+🔹 Computes an **overall_health_index** using normalized features  
+🔹 Exports the integrated dataset as:  
 
 
-Data Visualization (Power BI)
-File: powerbi/patient_insights.pbix
+---
 
-Bar Chart: Diagnosis Distribution
+## 📊 Power BI Visualization  
 
-Column Chart: Average Health Index by Diagnosis
+📁 **File:** `powerbi/patient_insights.pbix`  
 
-Scatter Plot: Steps vs Heart Rate
+| Visualization | Description |
+|----------------|--------------|
+| 📊 **Bar Chart** | Diagnosis Distribution |
+| 📈 **Column Chart** | Avg. Health Index by Diagnosis |
+| ⚙️ **Scatter Plot** | Steps vs Heart Rate |
+| 💡 **KPI Card** | Average Risk Score |
 
-KPI Card: Average Risk Score
+---
 
-📊 Example Insights
+## 🧠 Example Insights  
 
-Identify patient clusters with high risk and low activity levels.
+- 🔍 Identify patient clusters with **high risk and low activity levels**.  
+- ❤️ Observe correlations between **physical activity** and **heart health**.  
+- 🧾 Help clinicians gain **data-driven insights** for patient prioritization.  
 
-Observe trends between physical activity and cardiovascular indicators.
+---
 
-Provide clinicians with quick, data-driven insights for patient prioritization.
+## 🎓 Learning Outcomes  
 
-🧠 Learning Outcome
+- Applied **data wrangling and feature integration** using Python Pandas.  
+- Created **interactive healthcare dashboards** using Power BI.  
+- Demonstrated **end-to-end workflow** from raw data → visualization.  
 
-Applied data wrangling and integration using Python Pandas.
+---
 
-Created interactive healthcare analytics dashboards with Power BI.
+## 🗂 Project Structure  
 
-Demonstrated end-to-end workflow from raw data to visualization.
 
-📁 Project Structure
-Healthcare-Analytics/
-│
-├── data/
-│   ├── ehr_sample.csv
-│   ├── wearable_sample.csv
-│   ├── genomics_sample.csv
-│   ├── patient_integrated.csv
-│
-├── scripts/
-│   ├── build_integrated.py
-│
-├── powerbi/
-│   ├── patient_insights.pbix
-│
-└── README.md
+---
 
-🧾 Author
+## 👤 Author  
 
-Ruthik Siva Manikanta Bodicherla
-Data Science & ML Enthusiast | Healthcare Analytics Learner
+**Ruthik Siva Manikanta Bodicherla**  
+*Data Science & ML Enthusiast | Healthcare Analytics Learner*  
+
+
+---
+
+⭐ *If you found this project useful, consider giving it a star on GitHub!* 🌟
